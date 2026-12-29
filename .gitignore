@@ -1,0 +1,13 @@
+# Real credentials — never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime state (ping bookkeeping)
+state/
+
+# Editor/OS noise
+*.bak
+.DS_Store

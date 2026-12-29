@@ -1,0 +1,8 @@
+services:
+  mail-forwarder:
+    build: .
+    container_name: mail-forwarder
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./state:/data
