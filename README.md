@@ -77,6 +77,10 @@ docker compose logs -f
 - The host running the container must be up; mail arriving while it's
   down is still forwarded on the next cycle (it stays UNSEEN), as long
   as it hasn't been deleted from the source mailbox.
-- Replying to a forwarded message in the destination mailbox composes
-  from the destination account but targets the original participants —
-  correct behavior for a personal forwarding setup.
+- Replying to a forwarded message in the destination mailbox targets
+  the original participants. If the original sender address is also
+  added as a "Send as" address in the destination Gmail (Settings →
+  Accounts → "Send mail as"), the reply is composed and sent from that
+  address — the natural setup for personal forwarding, so conversations
+  continue under the original identity without touching the source
+  account.
